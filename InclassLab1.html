@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html> 
+    <head> 
+        <title> inclass lab 1 </title>
+    </head>
+
+    <body> 
+        <script> 
+            function checkNumber(num){
+                if(num == 0){
+                    console.log("Zero");
+                } 
+                if (num >= 0){
+                    console.log("Positive");
+                } else {
+                    console.log("Negetive");
+                }
+            }
+
+            function getAgeGroup(ageGroupCode){
+                switch(ageGroupCode){
+                    case "Y" || "y":
+                        console.log("Youth");
+                        break;
+                    
+                    case "A" || "a":
+                        console.log("Adult");
+                        break; 
+
+                    case "S" || "s":
+                        console.log("Senior");
+                        break; 
+
+                    default:
+                        console.log("Invalid age group");
+                        break; 
+                }
+            }
+            
+            checkNumber(10);
+            getAgeGroup("Y");   
+        </script>
+    </body>
+</html>
