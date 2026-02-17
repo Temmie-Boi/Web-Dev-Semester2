@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+    <html> 
+        <head>
+
+        </head>
+
+        <body> 
+            <h1> add 5 to a number </h1>
+            <label> enter grade </label>
+            <input type="text" id="inputNumber" placeholder="enter a number"> 
+            <br> <br> 
+            <button id="addBtn"> Add 5</button>
+            <p id="result"> result goes here</p>
+
+            <script>
+                // select all elements
+                const input = document.querySelector("#inputNumber");
+                const addBtn = document.querySelector("#addBtn");
+                const result = document.querySelector("#result");
+                
+                // add event listener
+                addBtn.addEventListener("click", AddFive);
+
+                function AddFive(){
+                    // get the number from the input 
+                    let number  = parseInt(input.value, 10); // converting string to int
+                    
+                    // check if number
+                    if(isNaN(number)){
+                        result.textContent = "Please enter a number";
+                        return; 
+                    }
+
+                    // add 5
+                    let total = number + 5;
+
+                    result.textContent =  total; // update the result
+                }
+
+
+            </script>
+        </body>
+    </html>
+    
