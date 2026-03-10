@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>TaskOMatic.com</title>
+        <link rel="stylesheet" href="main.css">
+    </head>
+
+    <body>
+        <fieldset>
+        <legend>Main Menu</legend>
+
+        <h1>Welcome to Task O Matic</h1>
+
+        <p>Here is our list of menu options to chose from</p>
+    
+        
+        <button id="btnCalendar">Calendar</button>
+
+        <br><br>
+            
+        <button id="btnCurrent">View Current Tasks</button>
+
+        <br><br>
+
+        <button id="btnAddDelete">Add/Delete Tasklist</button>
+
+        <br><br>
+
+        <button id="btnManual">View Task Instructional Manual</button>
+
+        <br><br>
+
+        <button id="btnLearn">Learn more about our app here</button>
+
+        </fieldset>
+        
+        <script>
+        
+            btnCalendar.addEventListener("click", () => {
+                window.location.href = "Calendar.html";
+            })
+
+            btnCurrent.addEventListener("click", () => {
+                window.location.href = "Tasks.html";
+            })
+
+             btnAddDelete.addEventListener("click", () => {
+                window.location.href = "AddorDeleteTask.html";
+            })
+            
+             btnManual.addEventListener("click", () => {
+                window.location.href = "Taskmanual.html";
+            })
+
+             btnLearn.addEventListener("click", () => {
+                window.location.href = "Learnaboutus.html";
+            })
+        </script>
+    </body>
+</html>

@@ -1,41 +1,91 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
     <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>TaskOMatic.com</title>
-        <link rel="stylesheet" href="style.css">
+        <title>TaskOMatic Calendar</title>
+        <link rel="stylesheet" href="main.css">
+
+        <style>
+        table, th, td {
+            border: 1px solid black;
+        }
+        </style>
     </head>
 
     <body>
+        <h2>Calendar Display</h2>
         <fieldset>
-        <legend>Calendar</legend>
 
-        <h1>Welcome to Task O Matic</h1>
+            <legend>Calendar</legend>
 
-        <p>Here is our list of menu options to chose from</p>
-    
-        <!-- Lorenzo, refer to C:\Users\epice\Desktop\College\Web design\Semester 1\week10_practice to add the button images -->
-        <input type="submit" name="Calendar" id="calendar_Button" value="Calendar"> 
+            <table>
+                <thead>
+                    <tr>
+                        <th>Sunday</th>
+                        <th>Monday</th>
+                        <th>Tuesday</th>
+                        <th>Wednesday</th>
+                        <th>Thursday</th>
+                        <th>Friday</th>
+                        <th>Saturday</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2">This first 1</td>
+                        <td rowspan="2">This first 2</td>
+                        <td rowspan="2">This first 3</td>
+                        <td rowspan="2">This first 4</td>
+                        <td rowspan="2">This first 5</td>
+                        <td rowspan="2">This first 6</td>
+                        <td>This first 7</td>
+                    </tr>
+                    
 
-        <input type="submit" name="Current Tasks" id="view_Current_Tasks" value="View Current Tasks">
+                    <tr>
+                        <td>This Second 1</td>
+                        <td>This Second 2</td>
+                        <td>This Second 3</td>
+                        <td>This Second 4</td>
+                        <td>This Second 5</td>
+                        <td>This Second 6</td>
+                        <td>This Second 7</td>
+                    </tr>
+                    <tr>
+                        <td>This Third 1</td>
+                        <td>This Third 2</td>
+                        <td>This Third 3</td>
+                        <td>This Third 4</td>
+                        <td>This Third 5</td>
+                        <td>This Third 6</td>
+                        <td>This Third 7</td>
+                    </tr>
+                    <tr>
+                        <td>This Fourth 1</td>
+                        <td>This Fourth 2</td>
+                        <td>This Fourth 3</td>
+                        <td>This Fourth 4</td>
+                        <td>This Fourth 5</td>
+                        <td>This Fourth 6</td>
+                        <td>This Fourth 7</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div style="height: 2000px;"></div> <!-- test to see if scrolling works :3 -->
 
-        <input type="submit" name="Add/Delete TaskList" id="add_Delete_Tasklist" value="Add/Delete Tasklist">
+        </fieldset>
 
-        <input type="submit" name="Add/Delete Individual Task" id="add_Delete_Ind_Task" value="Add/Delete Individual Task">
+            <p>If you would like to go somewhere else, click on one of these:</p>
 
-        <input type="submit" name="View Task Manual" id="instruction_Manual" value="View Task Instructional Manual">
-
-        <input type="submit" name="Go to Learn About Page" id="learn_More" value="Learn more about our app here">
-        
-        <div style="height: 2000px;"></div> <!-- test to see if scrolling works :3 -->
+            <br><br>
+            
+            <button id="btnMain">Main page</button> 
 
         <script>
-            const Calendar_Button = document.getElementById("calendar_Button");
-            const Current_Task_Button = document.getElementById("view_Current_Task");
-            const Add_Delete_Tasklist_Button = document.getElementById("add_Delete_Tasklist");
-            const Add_Delete_Individual_Task_Button = document.getElementById("add_Delete_Ind_Task");
-            const Learn_Page_Button = document.getElementById("learn_more");
+
+            btnMain.addEventListener("click", () => {
+                window.location.href = "Mainpage.html";
+            })
 
         </script>
     </body>
