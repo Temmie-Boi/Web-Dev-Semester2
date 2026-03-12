@@ -37,10 +37,10 @@
                         <td rowspan="2">This first 4</td>
                         <td rowspan="2">This first 5</td>
                         <td rowspan="2">This first 6</td>
-                        <td>This first 7</td>
+                        <td rowspan="2">This first 7</td>
                     </tr>
-                    
-
+					<tr>
+					</tr>
                     <tr>
                         <td>This Second 1</td>
                         <td>This Second 2</td>
@@ -79,14 +79,28 @@
 
             <br><br>
             
-            <button id="btnMain">Main page</button> 
+            <button id="btnMain">Main page</button>
+			<button id="btnCurrentTask">View Current Tasks</button>
+			<button id="btnAddDeleteTask">Add/Delete Tasks</button>
+			<button id="btnTaskManual">Task Manual</button>
+			<button id="btnLearnAboutUs">Learn About The Developers</button>
 
         <script>
-
             btnMain.addEventListener("click", () => {
                 window.location.href = "Mainpage.html";
             })
-
+			btnCurrentTask.addEventListener("click", () => {
+				window.location.href = "Tasks.html";
+			})
+			btnAddDeleteTask.addEventListener("click", () => {
+				window.location.href = "AddorDeleteTask.html";
+			})
+			btnTaskManual.addEventListener("click", () => {
+				window.location.href = "Taskmanual.html";
+			})
+			btnLearnAboutUs.addEventListener("click", () => {
+				window.location.href = "Learnaboutus.html";
+			})
         </script>
     </body>
 </html>
